@@ -6,10 +6,6 @@ por:
 
 1.Ana Sofia Yepes Rondón
 
-2.Katerine Taborda Taborda
-
-3.Valentina Cataño Jiménez
-
 Materia
 
 Tecnología
