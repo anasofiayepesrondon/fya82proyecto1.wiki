@@ -1,17 +1,17 @@
-Proyecto pedagógico del aula
+Proyecto pedagógico del aula:
 
-un carro con material reciclable
 
 por:
 
-1.Ana Sofia Yepes Rondón
+1.Ana Sofia Yepes Rondón.
+2.Sara Pérez Goez.
+3.Caterine Silva Quintero.
 
-Materia
-
+Materia:
 Tecnología
 
 grado:8-2
 
 Medellín-Colombia
 
-2023
+2024
